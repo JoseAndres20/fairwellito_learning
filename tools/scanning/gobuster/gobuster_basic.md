@@ -1,6 +1,6 @@
 ## Comando básico (búsqueda de directorios)
 ```python 
-gobuster dir -u https://challenges.hackrocks.com/restricted-area/ -w /usr/share/wordlists/dirb/common.txt -t 50 -o gobuster_dir.txt
+gobuster dir -u http://10.129.164.169:8443/login/ -w /usr/share/wordlists/dirb/common.txt -t 50 -o gobuster_dir.txt
 
 
 gobuster dir -u https://dumb-factor-authentication-2db2a35c2312f289-global.challs.brunnerne.xyz -w /usr/share/wordlists/dirb/common.txt -x .txt,.php,.docx,.zip
@@ -8,10 +8,14 @@ gobuster dir -u https://dumb-factor-authentication-2db2a35c2312f289-global.chall
 .DS_Store   //De algo de destock
 .htaccess   //De apache
 sitemap.xml
+
+
+gobuster dir -u http://10.129.164.169:8443 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -t 50 -x php,txt,json,html --exclude-length 0
+
 ```
 
 ```bash
-gobuster dir -u http://209.159.156.141:35169/
+gobuster dir -u http://10.129.164.169:8443/login/
  -w /usr/share/wordlists/dirb/common.txt -t 50 -o gobuster_dir.txt --exclude-length 75002
 
 ```
@@ -19,7 +23,7 @@ gobuster dir -u http://209.159.156.141:35169/
 
 ```bash
 gobuster dir \
-  -u http://bicho.dl/wp-content/ \
+  -u  http://bicho.dl/wp-content/ \
   -w /usr/share/dirbuster/wordlists/directory-list-2.3-medium.txt \
   -t 20 \
   --add-slash \
