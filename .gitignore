@@ -1,11 +1,26 @@
-# Obsidian
-.obsidian/
+# Obsidian — solo ignorar estado local, versionar config compartida
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/hotkeys.json
 
-# Archivos del sistema
+# VSCode — ignorar solo settings locales
+.vscode/settings.json
+
+# Sistema
 .DS_Store
 Thumbs.db
-.vscode/settings.json
-# Archivos temporales
+desktop.ini
+
+# Temporales
 *.tmp
 *.swp
 *~
+*.log
+
+# Nunca subir secretos (defensa en profundidad, el repo es público)
+.env
+*.pem
+*.key
+*password*
+*credential*

@@ -1,3 +1,5 @@
+# Exiftool
+
 ## 📷 2. El comando `exiftool`
 
 ### ¿Para qué sirve?

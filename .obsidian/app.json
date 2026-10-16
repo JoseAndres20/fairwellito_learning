@@ -1,0 +1,8 @@
+{
+  "attachmentFolderPath": "./img",
+  "promptDelete": false,
+  "spellcheck": true,
+  "strictLineBreaks": false,
+  "useMarkdownLinks": true,
+  "showLineNumber": true
+}

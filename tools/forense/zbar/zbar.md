@@ -1,3 +1,5 @@
+# Zbar — leer QR y códigos de barras
+
 Para scanear QR
 
 `zbar` sirve para leer códigos desde la terminal:

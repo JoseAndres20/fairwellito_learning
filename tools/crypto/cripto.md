@@ -1,4 +1,4 @@
-
+---
 tags:
   - ctf
   - writeup
@@ -26,7 +26,7 @@ El primer paso con cualquier archivo multimedia en un CTF de análisis forense e
 
 ```bash
 exiftool image.jpg
-````
+```
 
 ### Hallazgo Clave
 

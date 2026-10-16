@@ -1,70 +1,68 @@
 # 🧠 fairwellito_learning
 
-**Repositorio público** de documentación de aprendizaje en **Ciberseguridad**.
+**Repositorio público** de aprendizaje en **Ciberseguridad**. Funciona en **Obsidian y GitHub**: enlaces `[texto](./ruta)` + imágenes `![](img/...)` relativas.
 
 ---
 
 ## 🎯 Propósito
 
-Este repositorio es mi cuaderno digital donde documento todo lo que voy aprendiendo en ciberseguridad de forma práctica y ordenada:
+Cuaderno digital, práctico y ordenado:
 
-- 🧪 **CTFs:** Writeups de challenges de Fluid Attacks y otros
-- 🛠️ **Herramientas:** Guías, comandos y cheatsheets de herramientas de ciberseguridad
-- 📸 Evidencias y capturas (sin datos sensibles)
+- 🧪 **CTFs:** writeups (`ctf/`)
+- 🧩 **Labs:** máquinas por plataforma (`labs/`)
+- 🛠️ **Herramientas:** cheatsheets copy-paste (`tools/`)
+- 📝 **Apuntes:** teoría de curso por tema (`notes/`)
+- ⚙️ **Scripts:** automatización (`scripts/`)
 
-**Finalidad:** Aprendizaje educativo y ético. Todo el contenido es con fines legítimos de estudio y práctica autorizada.
+Finalidad educativa y ética, en entornos autorizados.
 
-> 💡 **Uso recomendado:** Abrir con Obsidian o VSCode para una mejor navegación entre archivos e imágenes.
-
----
-
-## ⚠️ Aviso Importante
-
-Este repositorio es **público** y de **solo lectura** para visitantes.
-
-- ❌ **NO** contiene ni debe contener credenciales, claves, contraseñas o datos sensibles
-- ✅ Todo el contenido es educativo y con fines éticos
-- ✅ Los laboratorios documentados se realizan en entornos controlados y autorizados
+> 💡 **Uso:** Obsidian como vault o VSCode. Todas las imágenes usan `img/` + ruta relativa, así se ven en los dos.
 
 ---
 
-## 📂 Estructura del Repositorio
+## ⚠️ Aviso
+
+Repo **público, solo lectura** para visitantes.
+
+- ❌ Sin credenciales, claves ni datos sensibles
+- ✅ Contenido educativo y ético
+- ✅ Labs en entornos controlados
+
+---
+
+## 📂 Estructura
 
 ```
 fairwellito_learning/
 ├── README.md
-├── ctf/                                # Writeups de CTF
-│   ├── fluid/                          #   Fluid Attacks (12 challenges + img/)
-│   ├── web/                            #   Web CTFs
-│   ├── forense/                        #   Forense
-│   ├── reversing/                      #   Reversing
-│   └── logs/                           #   Logs
-├── labs/                               # Labs de plataformas
-│   ├── tryhackme/                      #   TryHackMe (+ img/)
-│   └── hackthebox/                     #   HackTheBox (+ img/)
-├── tools/                              # Herramientas y técnicas
-│   ├── scanning/                       #   nmap, gobuster, nikto, dirsearch, fuzz
-│   ├── exploitation/                   #   sql, hydra, xss, john, wpscan, shell
-│   ├── web/                            #   jwt, cookies, html/js, flask, burp
-│   ├── crypto/                         #   cripto, rot13, a1z26, llaves
-│   ├── forense/                        #   exiftool, feh, tesseract, zbar
-│   ├── reversing/                      #   gdb, ghidra, strings, zsteg
-│   └── misc/                           #   proxychains, grep, bypass, git
-└── notes/                              # Apuntes varios
+├── templates/plantilla-nota.md
+├── ctf/
+│   ├── fluid/ (12) · pwnedcr/ · web/ · forense/ · reversing/ · logs/
+├── labs/
+│   ├── tryhackme/ · hackthebox/ · burp-suite/ · brunner/ · cylabs/ · hackrocks/
+├── tools/
+│   ├── scanning/ · exploitation/ · web/ · crypto/
+│   ├── forense/ · reversing/ · misc/ · osint/
+├── notes/
+│   ├── linux/ · sqli/ (class-01→17) · xss/ · csrf/ · curl/ · forense/
+└── scripts/web/webrecon.sh
 ```
+
+Cada carpeta tiene su `README.md` índice. Empieza por `ctf/README.md`, `labs/README.md`, `tools/README.md`, `notes/README.md`.
 
 ---
 
-## 🚀 Cómo Usar Este Repo
+## 🚀 Cómo usar
 
 ```bash
-# Clonar
 git clone https://github.com/JoseAndres20/fairwellito_learning.git
 cd fairwellito_learning
-
-# Abrir con Obsidian o VSCode
 code .
 ```
+
+- Nueva nota: copia `templates/plantilla-nota.md`.
+- Nombre: `kebab-case.md` minúsculas, sin espacios/tildes.
+- Imagen: guarda en `img/` junto a la nota y referencia `![](img/nombre.png)`.
 
 ---
 
@@ -72,36 +70,54 @@ code .
 
 | Carpeta | Contenido |
 |---|---|
-| [`ctf/fluid/`](./ctf/fluid) | Writeups Fluid Attacks CTF (12) |
-| [`ctf/web/`](./ctf/web) | CTFs web |
-| [`ctf/forense/`](./ctf/forense) | CTF forense |
-| [`ctf/reversing/`](./ctf/reversing) | CTF reversing |
-| [`labs/tryhackme/`](./labs/tryhackme) | Labs TryHackMe |
-| [`labs/hackthebox/`](./labs/hackthebox) | Labs HackTheBox |
-| [`tools/scanning/`](./tools/scanning) | nmap, gobuster, nikto, dirsearch |
-| [`tools/exploitation/`](./tools/exploitation) | sql, hydra, xss, john, shell |
-| [`tools/web/`](./tools/web) | jwt, cookies, html/js, flask |
-| [`tools/crypto/`](./tools/crypto) | cripto, rot13, a1z26 |
-| [`tools/forense/`](./tools/forense) | exiftool, feh, tesseract |
-| [`tools/reversing/`](./tools/reversing) | gdb, ghidra, strings, zsteg |
-| [`tools/misc/`](./tools/misc) | proxychains, grep, bypass |
-| [`notes/`](./notes) | Apuntes varios |
+| [`ctf/`](./ctf/README.md) | Writeups CTF |
+| [`ctf/fluid/`](./ctf/fluid/README.md) | Fluid Attacks (12) |
+| [`ctf/pwnedcr/`](./ctf/pwnedcr/README.md) | PWNEDCR |
+| [`ctf/web/`](./ctf/web/README.md) | Web JWT / code review |
+| [`labs/`](./labs/README.md) | Labs por plataforma |
+| [`labs/tryhackme/`](./labs/tryhackme/README.md) | TryHackMe |
+| [`labs/hackthebox/`](./labs/hackthebox/README.md) | HackTheBox |
+| [`labs/burp-suite/`](./labs/burp-suite/README.md) | Burp Academy SQLi |
+| [`labs/brunner/`](./labs/brunner/README.md) | Brunner OSINT + web |
+| [`labs/cylabs/`](./labs/cylabs/README.md) | CyLabs |
+| [`labs/hackrocks/`](./labs/hackrocks/README.md) | HackRocks |
+| [`tools/`](./tools/README.md) | Cheatsheets |
+| [`tools/scanning/`](./tools/scanning/README.md) | nmap, gobuster, nikto, dirsearch, fuzz |
+| [`tools/exploitation/`](./tools/exploitation/README.md) | sqli, xss, hydra, john, wpscan, shell |
+| [`tools/exploitation/sql/`](./tools/exploitation/sql/README.md) | SQLi consolidado — ver también `notes/sqli/` |
+| [`tools/web/`](./tools/web/README.md) | jwt, cookies, flask, burp |
+| [`tools/crypto/`](./tools/crypto/README.md) | rot13, a1z26, cripto |
+| [`tools/forense/`](./tools/forense/README.md) | exiftool, binwalk, steghide, tesseract |
+| [`tools/reversing/`](./tools/reversing/README.md) | gdb, ghidra, strings, zsteg |
+| [`tools/misc/`](./tools/misc/README.md) | proxychains, grep, git, bypass |
+| [`tools/osint/`](./tools/osint/README.md) | OSINT |
+| [`notes/`](./notes/README.md) | Apuntes por tema |
+| [`notes/sqli/`](./notes/sqli/README.md) | Curso SQLi class-01→17 |
+| [`notes/xss/`](./notes/xss/README.md) | Curso XSS |
+| [`notes/linux/`](./notes/linux/README.md) | Linux permisos + find |
+| [`scripts/`](./scripts/README.md) | `webrecon.sh` |
+| [`templates/`](./templates/plantilla-nota.md) | Plantilla nota nueva |
+
+Dónde buscar qué:
+
+- **SQLi:** `notes/sqli/` (teoría) → `tools/exploitation/sql/` (payloads) → `labs/burp-suite/` (práctica)
+- **XSS:** `notes/xss/` → `tools/exploitation/xss/`
+- **JWT/cookies:** `tools/web/jwt-tokens.md`, `tools/web/flask-cookies-edit.md`, `ctf/web/web-code-jwt.md`
+- **Linux:** `notes/linux/`
 
 ---
 
 ## 👨‍💻 Autor
 
-**José Andrés Acuña Rodríguez** — _"fairwellito"_  
+**José Andrés Acuña Rodríguez** — _"Bl4ckbash"_  
 Estudiante de Ingeniería en TI – UTN Costa Rica
-
-Documentación en Markdown — Material de apoyo y aprendizaje en ciberseguridad.
 
 ---
 
 ## 📜 Licencia
 
-Este repositorio es de carácter educativo y personal. El contenido es libre para consulta y referencia con fines de aprendizaje.
+Educativo y personal. Libre para consulta y referencia con fines de aprendizaje.
 
 ---
 
-**Última actualización:** Julio 2026
+**Última actualización:** Octubre 2026

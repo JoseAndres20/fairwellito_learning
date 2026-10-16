@@ -1,3 +1,5 @@
+# Nota
+
 Primero copia **solamente** el bloque que empieza:
 
 ```

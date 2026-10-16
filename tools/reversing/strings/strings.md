@@ -1,3 +1,4 @@
+# Strings
 
 ## 🧵 1. El comando `strings`
 

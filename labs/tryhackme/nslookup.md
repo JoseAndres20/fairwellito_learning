@@ -1,4 +1,6 @@
-![[Pasted image 20260527151252.png]]
+# Nslookup
+
+![pasted image 20260527151252](img/pasted-image-20260527151252.png)
 
 >Importante es apra visualisar dns  dominios con el -type=  es para ver  diferentes file
 
@@ -56,7 +58,7 @@ Authoritative answers can be found from:
 
 Other command is dig   domain  type
 
-![[Pasted image 20260527151833.png]]
+![pasted image 20260527151833](img/pasted-image-20260527151833.png)
 
 
 

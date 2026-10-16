@@ -12,7 +12,7 @@ https://gist.github.com/0x07dc/c2b36774aa5bc8107193c900008bfeb1
 nano /etc/tor/torrc   
 ```
 
-![[Pasted image 20260703110038.png]]
+![pasted image 20260703110038](img/pasted-image-20260703110038.png)
 
 
 # Ecender lo que es el tor para el proxy
@@ -29,4 +29,4 @@ proxychains curl  http://lonely-island.picoctf.net:64319/
 proxychains curl  http://lonely-island.picoctf.net:64319/ | grep "pico"
 ```
 
-![[Pasted image 20260703110538.png]]
+![pasted image 20260703110538](img/pasted-image-20260703110538.png)

@@ -1,3 +1,5 @@
+# Ping
+
 ## Basic Usage
 
 On Linux and macOS, use the `-c` flag to specify the number of packets to send.

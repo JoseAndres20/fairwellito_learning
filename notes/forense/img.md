@@ -1,3 +1,5 @@
+# Img
+
 ## 📋 Documentación Paso a Paso del Análisis Forense
 
 ### Paso 1: Generación del Body File (`fls`)
@@ -5,12 +7,12 @@
 Como la partición montada no mostraba el flag mediante búsquedas tradicionales (`grep`), decidiste extraer de forma cruda toda la estructura de metadatos del archivo de imagen utilizando `fls`:
 
 
-```python
+```bash
 fls -m / -r partition4.img > bod.txt
 ```
 
 #### Mostrar particiones borradas
-```python
+```bash
 fls -r -d disko-4.dd  
    
 r/r * 522629:	log/messages
@@ -30,7 +32,7 @@ Teniendo la metadata cruda en el archivo de texto, el siguiente paso lógico fue
 
 Bash
 
-```python
+```bash
 mactime -b bod.txt -d 2>/dev/null > timeline.csv
 
 #otras maneras vectores de verificacion
@@ -49,7 +51,7 @@ Al analizar los eventos y archivos indexados en la línea de tiempo o las cadena
 
 Bash
 
-```python
+```bash
 icat partition4.img 4943    # Salida: poweroff
 icat partition4.img 33020   # Salida: shutdown%
 icat partition4.img 33017   # Salida: Archivos de configuración antiguos (depconfig, deptree, etc.)
@@ -61,7 +63,7 @@ Finalmente, diste con el inodo crítico: el **`32716`**, el cual resguardaba un 
 
 Bash
 
-```python
+```bash
 icat partition4.img 32716
 ```
 

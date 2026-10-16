@@ -1,3 +1,5 @@
+# Zsteg
+
 ⚠️ **Importante:** `zsteg` solo funciona bien con **PNG y BMP**
 
 ### ¿Qué hace exactamente?
@@ -11,4 +13,4 @@ Una imagen está hecha de píxeles, y cada píxel tiene valores de color (RGB). 
 zsteg imagen.png
 ```
 
-![[Pasted image 20260625150648.png]]
+![pasted image 20260625150648](img/pasted-image-20260625150648.png)
