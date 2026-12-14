@@ -1,6 +1,9 @@
-
-
-## title: SecureVault - SHA-256 Length Extension Attack tags: [ctf, web, crypto, length-extension, sha256, flask] category: Web/Crypto difficulty: Medium status: Resuelto
+---
+title: "SecureVault - SHA-256 Length Extension Attack"
+tags: [ctf, web, crypto, length-extension, sha256, flask]
+plataforma: fluid
+estado: Resuelto
+---
 
 # SecureVault File Sharing — Length Extension Attack
 

@@ -9,6 +9,8 @@ Los archivos binarios (como imágenes, ejecutables, PDFs o audios) están llenos
 #### Dar formato mas legible
 ```bash
 strings domain(nombre del file) | less
+strings -el  file 
+srrings -eb  file
 
 ```
 

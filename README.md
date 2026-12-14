@@ -4,6 +4,26 @@
 
 ---
 
+## 🔎 Búsqueda rápida
+
+| Si buscas... | Ve a |
+|---|---|
+| Teoría y pasos de SQLi | [`notes/sqli/`](./notes/sqli/README.md) (class-01 → 17) |
+| Payloads SQLi listos | [`tools/exploitation/sql/`](./tools/exploitation/sql/README.md) |
+| XSS: payloads por contexto | [`notes/xss/`](./notes/xss/README.md) → [`tools/exploitation/xss/`](./tools/exploitation/xss/README.md) |
+| JWT, cookies, Jinja, Burp | [`tools/web/`](./tools/web/README.md) |
+| Comandos de Linux | [`notes/linux/`](./notes/linux/README.md) |
+| Escanear una máquina | [`tools/scanning/`](./tools/scanning/README.md) |
+| Imagen, audio, QR, ZIP | [`tools/forense/`](./tools/forense/README.md) |
+| Un `.pcap` o un volcado de memoria | [`tools/forense/wireshark/`](./tools/forense/wireshark/wireshark-tshark.md) · [`tools/forense/volatility/`](./tools/forense/volatility/volatility.md) |
+| Decodificar Base64, Base32, XOR, hex | [`tools/misc/cyberchef/`](./tools/misc/cyberchef/cyberchef.md) |
+| Un `.jar` o bytecode Java | [`tools/reversing/javap/`](./tools/reversing/javap/javap.md) |
+| Serie navideña "Los Traviesos" | [`ctf/tropical-adviento/`](./ctf/tropical-adviento/README.md) |
+| Un writeup de CTF | [`ctf/`](./ctf/README.md) |
+| Una máquina o lab | [`labs/`](./labs/README.md) |
+
+---
+
 ## 🎯 Propósito
 
 Cuaderno digital, práctico y ordenado:
@@ -15,8 +35,6 @@ Cuaderno digital, práctico y ordenado:
 - ⚙️ **Scripts:** automatización (`scripts/`)
 
 Finalidad educativa y ética, en entornos autorizados.
-
-> 💡 **Uso:** Obsidian como vault o VSCode. Todas las imágenes usan `img/` + ruta relativa, así se ven en los dos.
 
 ---
 
@@ -37,18 +55,20 @@ fairwellito_learning/
 ├── README.md
 ├── templates/plantilla-nota.md
 ├── ctf/
-│   ├── fluid/ (12) · pwnedcr/ · web/ · forense/ · reversing/ · logs/
+│   ├── fluid/ · pwnedcr/ · web/ · forense/ · reversing/ · logs/
+│   ├── tropical-adviento/  (serie navideña, 8 retos)
 ├── labs/
 │   ├── tryhackme/ · hackthebox/ · burp-suite/ · brunner/ · cylabs/ · hackrocks/
 ├── tools/
 │   ├── scanning/ · exploitation/ · web/ · crypto/
 │   ├── forense/ · reversing/ · misc/ · osint/
 ├── notes/
-│   ├── linux/ · sqli/ (class-01→17) · xss/ · csrf/ · curl/ · forense/
+│   ├── linux/ · sqli/ (class-01→17) · xss/ · csrf/ · curl/
+│   ├── forense/ · reversing/ · cloud/
 └── scripts/web/webrecon.sh
 ```
 
-Cada carpeta tiene su `README.md` índice. Empieza por `ctf/README.md`, `labs/README.md`, `tools/README.md`, `notes/README.md`.
+Cada carpeta tiene su `README.md` índice. Los índices llevan una tabla con **archivo + descripción** corta.
 
 ---
 
@@ -61,8 +81,8 @@ code .
 ```
 
 - Nueva nota: copia `templates/plantilla-nota.md`.
-- Nombre: `kebab-case.md` minúsculas, sin espacios/tildes.
-- Imagen: guarda en `img/` junto a la nota y referencia `![](img/nombre.png)`.
+- Nombre: `kebab-case.md` en minúsculas, sin espacios ni tildes.
+- Imagen: guárdala en `img/` junto a la nota y referencia `![](img/nombre.png)`.
 
 ---
 
@@ -73,6 +93,7 @@ code .
 | [`ctf/`](./ctf/README.md) | Writeups CTF |
 | [`ctf/fluid/`](./ctf/fluid/README.md) | Fluid Attacks (12) |
 | [`ctf/pwnedcr/`](./ctf/pwnedcr/README.md) | PWNEDCR |
+| [`ctf/tropical-adviento/`](./ctf/tropical-adviento/README.md) | Serie navideña (8) |
 | [`ctf/web/`](./ctf/web/README.md) | Web JWT / code review |
 | [`labs/`](./labs/README.md) | Labs por plataforma |
 | [`labs/tryhackme/`](./labs/tryhackme/README.md) | TryHackMe |
@@ -85,31 +106,26 @@ code .
 | [`tools/scanning/`](./tools/scanning/README.md) | nmap, gobuster, nikto, dirsearch, fuzz |
 | [`tools/exploitation/`](./tools/exploitation/README.md) | sqli, xss, hydra, john, wpscan, shell |
 | [`tools/exploitation/sql/`](./tools/exploitation/sql/README.md) | SQLi consolidado — ver también `notes/sqli/` |
-| [`tools/web/`](./tools/web/README.md) | jwt, cookies, flask, burp |
+| [`tools/web/`](./tools/web/README.md) | jwt, cookies, jinja, burp |
 | [`tools/crypto/`](./tools/crypto/README.md) | rot13, a1z26, cripto |
-| [`tools/forense/`](./tools/forense/README.md) | exiftool, binwalk, steghide, tesseract |
+| [`tools/forense/`](./tools/forense/README.md) | exiftool, binwalk, steghide, tesseract, wireshark, xortool, photorec, volatility |
 | [`tools/reversing/`](./tools/reversing/README.md) | gdb, ghidra, strings, zsteg |
 | [`tools/misc/`](./tools/misc/README.md) | proxychains, grep, git, bypass |
 | [`tools/osint/`](./tools/osint/README.md) | OSINT |
 | [`notes/`](./notes/README.md) | Apuntes por tema |
 | [`notes/sqli/`](./notes/sqli/README.md) | Curso SQLi class-01→17 |
 | [`notes/xss/`](./notes/xss/README.md) | Curso XSS |
-| [`notes/linux/`](./notes/linux/README.md) | Linux permisos + find |
+| [`notes/linux/`](./notes/linux/README.md) | Linux: comandos, permisos, find |
+| [`notes/cloud/`](./notes/cloud/README.md) | AWS básico |
+| [`notes/reversing/`](./notes/reversing/README.md) | Reversing: UPX y strings |
 | [`scripts/`](./scripts/README.md) | `webrecon.sh` |
-| [`templates/`](./templates/plantilla-nota.md) | Plantilla nota nueva |
-
-Dónde buscar qué:
-
-- **SQLi:** `notes/sqli/` (teoría) → `tools/exploitation/sql/` (payloads) → `labs/burp-suite/` (práctica)
-- **XSS:** `notes/xss/` → `tools/exploitation/xss/`
-- **JWT/cookies:** `tools/web/jwt-tokens.md`, `tools/web/flask-cookies-edit.md`, `ctf/web/web-code-jwt.md`
-- **Linux:** `notes/linux/`
+| [`templates/`](./templates/plantilla-nota.md) | Plantilla de nota nueva |
 
 ---
 
 ## 👨‍💻 Autor
 
-**José Andrés Acuña Rodríguez** — _"Bl4ckbash"_  
+**José Andrés Acuña Rodríguez** — _"Bl4ckbash"_
 Estudiante de Ingeniería en TI – UTN Costa Rica
 
 ---
@@ -120,4 +136,4 @@ Educativo y personal. Libre para consulta y referencia con fines de aprendizaje.
 
 ---
 
-**Última actualización:** Octubre 2026
+**Última actualización:** Diciembre 2026

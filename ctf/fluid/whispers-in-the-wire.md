@@ -1,10 +1,14 @@
-![pasted image 20260704085828](img/pasted-image-20260704085828.png)![pasted image 20260704090001](img/pasted-image-20260704090001.png)
-
+---
+title: "WhisperChat - Broken Access Control via Shared API Key"
+tags: [ctf, mobile, android, apk, broken-access-control, idor, reverse-engineering]
+plataforma: fluid
+estado: Resuelto
 ---
 
-## title: WhisperChat - Broken Access Control via Shared API Key tags: [ctf, mobile, android, apk, broken-access-control, idor, reverse-engineering] category: Mobile/Web difficulty: Easy-Medium status: Resuelto
-
 # WhisperChat — Broken Access Control (Admin Feed Reachable by Anyone)
+
+![pasted image 20260704085828](img/pasted-image-20260704085828.png)
+![pasted image 20260704090001](img/pasted-image-20260704090001.png)
 
 ## 📋 Resumen
 

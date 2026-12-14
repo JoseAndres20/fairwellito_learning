@@ -1,12 +1,15 @@
 # Reversing
 
-gdb, ghidra, strings, zsteg.
+gdb, ghidra, javap, strings, zsteg.
 
 ## Carpetas
 
-- [gdb/](./gdb/) (1 notas)
-- [ghidra/](./ghidra/) (1 notas)
-- [strings/](./strings/) (1 notas)
-- [zsteg/](./zsteg/) (1 notas)
+| Carpeta | Contenido |
+|---|---|
+| [gdb/](./gdb/README.md) | Depurar binarios |
+| [ghidra/](./ghidra/README.md) | Decompilador con interfaz |
+| [javap/](./javap/README.md) | Bytecode de un `.class` o un `.jar` |
+| [strings/](./strings/README.md) | Texto dentro de un binario |
+| [zsteg/](./zsteg/README.md) | Esteganografía en PNG/BMP |
 
 > Imágenes en `img/` con ruta relativa — visibles en Obsidian y GitHub.

@@ -2,10 +2,10 @@
 
 ## Comando básico (búsqueda de directorios)
 ```python 
-gobuster dir -u http://10.129.164.169:8443/login/ -w /usr/share/wordlists/dirb/common.txt -t 50 -o gobuster_dir.txt
+gobuster dir -u http://chals.tropicalhunters.com:9012/ -w /usr/share/wordlists/dirb/common.txt -t 50 -o gobuster_dir.txt
 
 
-gobuster dir -u https://dumb-factor-authentication-2db2a35c2312f289-global.challs.brunnerne.xyz -w /usr/share/wordlists/dirb/common.txt -x .txt,.php,.docx,.zip
+gobuster dir -u https://challenges.hackrocks.com/baby-ninja/ -w /usr/share/wordlists/dirb/common.txt -x txt,php,docx,zip,pdf,md,bak,sql,tar.gz
 
 .DS_Store   //De algo de destock
 .htaccess   //De apache

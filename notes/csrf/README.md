@@ -1,11 +1,11 @@
 # CSRF
 
-Change-email GET/POST.
+Ataque CSRF: cambiar el correo de la víctima con un formulario propio.
 
 ## Notas
 
 | Archivo | Descripción |
 |---|---|
-| [csrf.md](./csrf.md) | csrf |
+| [csrf.md](./csrf.md) | Cambio de email por GET/POST y robo del token CSRF |
 
 > Imágenes en `img/` con ruta relativa — visibles en Obsidian y GitHub.
