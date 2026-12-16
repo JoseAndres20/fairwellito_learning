@@ -56,7 +56,7 @@ fairwellito_learning/
 ├── templates/plantilla-nota.md
 ├── ctf/
 │   ├── fluid/ · pwnedcr/ · web/ · forense/ · reversing/ · logs/
-│   ├── tropical-adviento/  (serie navideña, 8 retos)
+│   ├── tropical-adviento/  (serie navideña, 9 retos)
 ├── labs/
 │   ├── tryhackme/ · hackthebox/ · burp-suite/ · brunner/ · cylabs/ · hackrocks/
 ├── tools/
@@ -93,7 +93,7 @@ code .
 | [`ctf/`](./ctf/README.md) | Writeups CTF |
 | [`ctf/fluid/`](./ctf/fluid/README.md) | Fluid Attacks (12) |
 | [`ctf/pwnedcr/`](./ctf/pwnedcr/README.md) | PWNEDCR |
-| [`ctf/tropical-adviento/`](./ctf/tropical-adviento/README.md) | Serie navideña (8) |
+| [`ctf/tropical-adviento/`](./ctf/tropical-adviento/README.md) | Serie navideña (9) |
 | [`ctf/web/`](./ctf/web/README.md) | Web JWT / code review |
 | [`labs/`](./labs/README.md) | Labs por plataforma |
 | [`labs/tryhackme/`](./labs/tryhackme/README.md) | TryHackMe |

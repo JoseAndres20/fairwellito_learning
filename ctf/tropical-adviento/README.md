@@ -16,6 +16,7 @@ Cada reto está en su propio archivo.
 | 6 | [usb-establo-fat.md](./usb-establo-fat.md) | FAT16 / archivo borrado | `TH{la_usb_recuerda_lo_borrado_67}` |
 | 7 | [caja-sospechosa-capas.md](./caja-sospechosa-capas.md) | Archivos anidados + zip cifrado | `TH{los_renos_abren_todas_las_cajas_93}` |
 | 8 | [muneco-parlante-java.md](./muneco-parlante-java.md) | Reversing Java / XOR | `TH{el_muneco_llama_a_casa_63}` |
+| 9 | [exigencias-pdf.md](./exigencias-pdf.md) | Forense PDF / historial incremental | `TH{el_pdf_tiene_historial_97}` |
 
 ## Piezas de la frase
 
@@ -29,8 +30,9 @@ Cada reto está en su propio archivo.
 | 12/24 | red |
 | 13/24 | queda |
 | 14/24 | cuidada |
+| 15/24 | por |
 
-Total: 8 de 24 piezas. Faltan 01-04, 06, 11 y 15-24.
+Total: 9 de 24 piezas. Faltan 01-04, 06, 11 y 16-24.
 
 ## Pistas sueltas de la serie
 
@@ -39,24 +41,38 @@ Total: 8 de 24 piezas. Faltan 01-04, 06, 11 y 15-24.
 - "Los relojes de la cabaña marcan UTC-6: allá no hay horario de verano"
 - "cobija, agua dulce, niebla y robles"
 - Dominio C2 en tres retos: `traviesos-c2.lat` / `203.0.113.66:443`
-- Frase armada hasta ahora: "…los … llegaron a tiempo y … red … queda cuidada…"
+- Frase armada hasta ahora: "…los … llegaron a tiempo y … red … queda cuidada por…"
 
 ## Herramientas usadas
 
 | Herramienta | Para qué | Nota |
 |---|---|---|
-| Python + Pillow | Leer cuadros de GIF | — |
-| Python + numpy/scipy | Espectrogramas y DTMF | — |
+| Python + Pillow | Leer cuadros de GIF | [python-forense](../../tools/misc/python-forense/python-forense.md) |
+| Python + numpy/scipy/wave | Espectrogramas y DTMF | [python-forense](../../tools/misc/python-forense/python-forense.md) |
+| Python + zlib/re | Descomprimir streams de PDF | [python-forense](../../tools/misc/python-forense/python-forense.md) |
+| Python + struct | Parsear FAT16 a mano | [python-forense](../../tools/misc/python-forense/python-forense.md) |
+| Python + zipfile | Abrir zips cifrados por script | [python-forense](../../tools/misc/python-forense/python-forense.md) |
 | Python + scapy | Leer y filtrar `.pcap` | — |
 | tshark / Wireshark | Ver tráfico de red | [wireshark](../../tools/forense/wireshark/wireshark-tshark.md) |
-| CyberChef | Base32/Base64, XOR, hex | [cyberchef](../../tools/misc/cyberchef/cyberchef.md) |
+| CyberChef | Base32/Base64, XOR, hex, binario | [cyberchef](../../tools/misc/cyberchef/cyberchef.md) |
 | xortool | Longitud y valor de clave XOR | [xortool](../../tools/forense/xortool/xortool.md) |
 | javap (JDK) | Bytecode de un `.jar` | [javap](../../tools/reversing/javap/javap.md) |
 | binwalk | Extraer capas anidadas | [binwalk](../../tools/forense/binwalk/binwalk.md) |
 | photorec | Recuperar archivos borrados | [photorec](../../tools/forense/photorec/photorec.md) |
-| Audacity / sox | Ver espectrogramas | [sox](../../tools/forense/sox/sox.md) |
-| unzip / zipinfo | Ver y abrir zips cifrados | — |
-| xxd | Ver bytes en hexadecimal | — |
-| Python + struct | Parsear FAT16 a mano | — |
+| Audacity | Ver espectrogramas (GUI) | [audacity](../../tools/forense/audacity/audacity.md) |
+| sox | Espectrograma por terminal | [sox](../../tools/forense/sox/sox.md) |
+| unzip / zipinfo / tar | Abrir y listar zips y tar | [compresion](../../tools/misc/compresion/compresion.md) |
+| zcat / bzcat / xzcat | Descomprimir gzip, bzip2 y xz | [compresion](../../tools/misc/compresion/compresion.md) |
+| file | Identificar el formato real de un archivo | [compresion](../../tools/misc/compresion/compresion.md) |
+| xxd | Ver bytes en hexadecimal | [xxd](../../tools/misc/xxd/xxd.md) |
+| grep / head | Contar y cortar versiones de un PDF | [grep](../../tools/misc/grep/grep-command.md) |
+| sed / awk / sort / tr / base32 | Filtrar, ordenar y decodificar texto | [shell-texto](../../tools/misc/shell-texto/shell-texto.md) |
+| qpdf | Revisar PDF (no sirve para historial) | [qpdf](../../tools/forense/qpdf/qpdf.md) |
+| pdf-parser.py | Ver objetos y streams de un PDF | [pdf-parser](../../tools/forense/pdf-parser/pdf-parser.md) |
+| exiftool | Metadatos (no se usó: no tenía la flag) | [exiftool](../../tools/forense/exiftool/exiftool.md) |
+| PowerShell -EncodedCommand | Decodificar el script oculto de una tarea | [powershell-encodedcommand](../../tools/forense/powershell-encodedcommand/powershell-encodedcommand.md) |
+| ezgif.com/split | Separar un GIF en cuadros (online) | [ezgif](../../tools/misc/ezgif/ezgif.md) |
+| Python + zlib | Descomprimir streams de un PDF | — |
+| grep -a -b -o / head -c | Contar y cortar versiones de un PDF por byte | — |
 
 > Imágenes en `img/` con ruta relativa — visibles en Obsidian y GitHub.

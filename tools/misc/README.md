@@ -6,11 +6,16 @@ Herramientas sueltas: CyberChef, proxychains, grep, git, bypasses y comparacione
 
 | Carpeta | Contenido |
 |---|---|
+| [compresion/](./compresion/README.md) | `file`, zip, tar, gzip, bzip2, xz |
 | [cyberchef/](./cyberchef/README.md) | Recetas para decodificar sin código |
 | [edit-post/](./edit-post/README.md) | Cambiar User-Agent y saltar geobloqueo |
+| [ezgif/](./ezgif/README.md) | Separar un GIF animado en cuadros (online) |
 | [fox/](./fox/README.md) | Navegador de terminal |
 | [grep/](./grep/README.md) | Buscar texto y patrones |
 | [proxychains/](./proxychains/README.md) | Enviar tráfico por proxy/Tor |
+| [python-forense/](./python-forense/README.md) | Python para PDF, FAT, zip, GIF y audio |
+| [shell-texto/](./shell-texto/README.md) | `sed`, `awk`, `sort`, `tr`, `base32`, `head` |
+| [xxd/](./xxd/README.md) | Ver y comparar bytes en hexadecimal |
 
 ## Notas
 
