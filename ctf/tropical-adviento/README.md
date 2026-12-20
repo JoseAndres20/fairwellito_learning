@@ -17,6 +17,8 @@ Cada reto está en su propio archivo.
 | 7 | [caja-sospechosa-capas.md](./caja-sospechosa-capas.md) | Archivos anidados + zip cifrado | `TH{los_renos_abren_todas_las_cajas_93}` |
 | 8 | [muneco-parlante-java.md](./muneco-parlante-java.md) | Reversing Java / XOR | `TH{el_muneco_llama_a_casa_63}` |
 | 9 | [exigencias-pdf.md](./exigencias-pdf.md) | Forense PDF / historial incremental | `TH{el_pdf_tiene_historial_97}` |
+| 19 | [servidor-reparto-tar.md](./servidor-reparto-tar.md) | Forense en capas / Base64 → Gzip → XOR | `TH{persistencia_con_llave_ajena_94}` |
+| 20 | [api-turnos-mass-assignment.md](./api-turnos-mass-assignment.md) | Web / API — Mass Assignment | `TH{asignacion_masiva_te_hace_jefe_98}` |
 
 ## Piezas de la frase
 
@@ -31,8 +33,10 @@ Cada reto está en su propio archivo.
 | 13/24 | queda |
 | 14/24 | cuidada |
 | 15/24 | por |
+| 19/24 | pero |
+| 20/24 | seguro |
 
-Total: 9 de 24 piezas. Faltan 01-04, 06, 11 y 16-24.
+Total: 11 de 24 piezas. Faltan 01-04, 06, 11, 16-18 y 21-24.
 
 ## Pistas sueltas de la serie
 
@@ -40,8 +44,10 @@ Total: 9 de 24 piezas. Faltan 01-04, 06, 11 y 16-24.
 - "Nos vemos donde hace frío en el trópico"
 - "Los relojes de la cabaña marcan UTC-6: allá no hay horario de verano"
 - "cobija, agua dulce, niebla y robles"
-- Dominio C2 en tres retos: `traviesos-c2.lat` / `203.0.113.66:443`
-- Frase armada hasta ahora: "…los … llegaron a tiempo y … red … queda cuidada por…"
+- Dominio C2 en tres retos: `traviesos-c2.lat` / `203.0.113.66:443` (también aparece en `beacon.conf` del reto 19)
+- Llave SSH intrusa: `krampus@cabana-buenavista` (reto 19) — el nombre del host es la clave XOR
+- Guardia del 24 a medianoche vacía: "así se fugaron" (reto 20)
+- Frase armada hasta ahora: "…los … llegaron a tiempo y … red … queda cuidada por… pero … seguro…"
 
 ## Herramientas usadas
 
@@ -74,5 +80,6 @@ Total: 9 de 24 piezas. Faltan 01-04, 06, 11 y 16-24.
 | ezgif.com/split | Separar un GIF en cuadros (online) | [ezgif](../../tools/misc/ezgif/ezgif.md) |
 | Python + zlib | Descomprimir streams de un PDF | — |
 | grep -a -b -o / head -c | Contar y cortar versiones de un PDF por byte | — |
+| curl | Probar endpoints de la API (GET/POST con `-X`, `-H`, `-d`) | [curl](../../notes/curl/curl.md) |
 
 > Imágenes en `img/` con ruta relativa — visibles en Obsidian y GitHub.
