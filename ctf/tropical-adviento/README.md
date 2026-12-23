@@ -19,6 +19,8 @@ Cada reto está en su propio archivo.
 | 9 | [exigencias-pdf.md](./exigencias-pdf.md) | Forense PDF / historial incremental | `TH{el_pdf_tiene_historial_97}` |
 | 19 | [servidor-reparto-tar.md](./servidor-reparto-tar.md) | Forense en capas / Base64 → Gzip → XOR | `TH{persistencia_con_llave_ajena_94}` |
 | 20 | [api-turnos-mass-assignment.md](./api-turnos-mass-assignment.md) | Web / API — Mass Assignment | `TH{asignacion_masiva_te_hace_jefe_98}` |
+| 21 | [maquina-de-carbon.md](./maquina-de-carbon.md) | Reversing / Pwn — buffer overflow + puntero a función | Pendiente (remoto `:9018`) |
+| 22 | [candado-vm-opcodes.md](./candado-vm-opcodes.md) | Reversing — validador con VM de opcodes | `TH{vm_de_opcodes_de_escarcha_99}` |
 
 ## Piezas de la frase
 
@@ -35,8 +37,9 @@ Cada reto está en su propio archivo.
 | 15/24 | por |
 | 19/24 | pero |
 | 20/24 | seguro |
+| 22/24 | saltarse |
 
-Total: 11 de 24 piezas. Faltan 01-04, 06, 11, 16-18 y 21-24.
+Total: 12 de 24 piezas. Faltan 01-04, 06, 11, 16-18, 21 y 23-24.
 
 ## Pistas sueltas de la serie
 
@@ -47,7 +50,8 @@ Total: 11 de 24 piezas. Faltan 01-04, 06, 11, 16-18 y 21-24.
 - Dominio C2 en tres retos: `traviesos-c2.lat` / `203.0.113.66:443` (también aparece en `beacon.conf` del reto 19)
 - Llave SSH intrusa: `krampus@cabana-buenavista` (reto 19) — el nombre del host es la clave XOR
 - Guardia del 24 a medianoche vacía: "así se fugaron" (reto 20)
-- Frase armada hasta ahora: "…los … llegaron a tiempo y … red … queda cuidada por… pero … seguro…"
+- Candado abierto: "puerta norte de la cabana" (reto 22) — la llave es `PuertaNorte_2412`
+- Frase armada hasta ahora: "…los … llegaron a tiempo y … red … queda cuidada por… pero … seguro… saltarse…"
 
 ## Herramientas usadas
 
@@ -81,5 +85,9 @@ Total: 11 de 24 piezas. Faltan 01-04, 06, 11, 16-18 y 21-24.
 | Python + zlib | Descomprimir streams de un PDF | — |
 | grep -a -b -o / head -c | Contar y cortar versiones de un PDF por byte | — |
 | curl | Probar endpoints de la API (GET/POST con `-X`, `-H`, `-d`) | [curl](../../notes/curl/curl.md) |
+| file / nm / objdump | Identificar, listar símbolos y desensamblar ELF (Intel) | — |
+| strings | Buscar cadenas legibles en binarios | [strings](../../tools/reversing/strings/strings.md) |
+| Python + struct | Empaquetar direcciones little-endian (`<Q`) para el payload | [python-forense](../../tools/misc/python-forense/python-forense.md) |
+| nc (netcat) | Enviar payload binario al servicio remoto | — |
 
 > Imágenes en `img/` con ruta relativa — visibles en Obsidian y GitHub.
